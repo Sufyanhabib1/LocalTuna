@@ -1,0 +1,1 @@
+uilt a Spotify-like offline player with queue management and sorting, featuring a recommendation system using graphs that suggests songs by genre and artist similarity even without internet. Utilized linked lists, queues, hash map, and graphs for efficient data handling. Tech: C++, Qt Creator
